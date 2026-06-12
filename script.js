@@ -1,0 +1,1 @@
+console.log("Chander Prakesh Jewellery Website Loaded");
